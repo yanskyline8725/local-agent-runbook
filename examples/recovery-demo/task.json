@@ -1,0 +1,10 @@
+{
+  "executor": "demo",
+  "goal": "用合成回执演示阶段审批、恢复、停止和未确认动作拦截",
+  "workspace": "project",
+  "limits": {
+    "max_attempts_per_phase": 2,
+    "phase_seconds": 300,
+    "active_run_seconds": 1200
+  }
+}

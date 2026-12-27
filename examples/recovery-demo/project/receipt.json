@@ -1,0 +1,8 @@
+{
+  "status": "execution_complete_unverified",
+  "session_id": "ses_example",
+  "summary": "合成工具已生成结果；是否符合要求仍需独立验收。",
+  "tools": 3,
+  "errors": 0,
+  "independently_verified": false
+}
